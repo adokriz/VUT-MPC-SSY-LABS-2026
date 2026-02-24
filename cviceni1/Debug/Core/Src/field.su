@@ -1,0 +1,2 @@
+../Core/Src/field.c:14:6:fillArrayWithChars	32	static
+../Core/Src/field.c:21:6:generateField	16	static

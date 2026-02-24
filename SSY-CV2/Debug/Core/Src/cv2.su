@@ -1,0 +1,8 @@
+../Core/Src/cv2.c:11:6:LED_init	4	static
+../Core/Src/cv2.c:25:6:LED_ON	16	static
+../Core/Src/cv2.c:30:6:LED_OFF	16	static
+../Core/Src/cv2.c:35:6:blinkThreeTimes	24	static
+../Core/Src/cv2.c:43:6:BUTTON_init	4	static
+../Core/Src/cv2.c:52:14:buttonDebounce	16	static
+../Core/Src/cv2.c:64:6:turnBlueLedWithButton	16	static
+../Core/Src/cv2.c:74:6:halLedOn	8	static
